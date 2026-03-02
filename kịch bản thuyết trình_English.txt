@@ -1,0 +1,58 @@
+﻿Slide 1: Tên slide - Beyond Optimization: A Bio-Cybernetics Framework for Responsible Personalized Learning
+Người 1: Welcome everyone, and thank you for joining our presentation at EAI RAIDS 2026. Today, I am excited to share our research titled “Beyond Optimization: A Bio-Cybernetics Framework for Responsible Personalized Learning”. My name is Tran Thanh Thang, representing our research team from Dong A University. We will explore how to make AI in education not just smarter, but more human-centered and sustainable.
+
+
+Slide 2: The “Optimization Trap” in AI in Education
+Người 1: Let’s start by looking at the current state of AI in education. Traditional systems, built on the Industry 4.0 mindset, prioritize rapid processing speed and maximizing short-term scores. We call this the “Optimization Trap”. For instance, popular Deep Knowledge Tracing models offer high accuracy, but they act as a “black box” and completely ignore a student’s cognitive fatigue. Pushing a tired learner to do complex tasks actually violates the ethical principle of “Do No Harm”. This turns personalization into a burden rather than a benefit. Industry 5.0 challenges us to shift from this cold automation to a sustainable, health-conscious approach.
+
+
+Slide 3: Theoretical Foundation: Biology Meets Learning
+Người 1: So, why does the “maximum effort” approach fail in long-term learning? The answer lies in our biology. According to Cognitive Load Theory, our working memory has strict capacity limits. Traditional systems falsely assume a learner’s energy and capability are static over time. However, the famous Yerkes-Dodson curve shows us that performance and stress form an inverted U-shape. A little arousal helps focus, but too much stress leads straight to anxiety and a drop in performance. Our goal is to keep the learner at the peak of this curve—the “Optimal Flow State”—by dynamically matching task difficulty to their fluctuating energy levels.
+
+
+Slide 4: Bio-Cybernetic Personalized Knowledge Tree (Bio-PKT)
+Người 1: To achieve this flow state, we developed the Bio-Cybernetic Personalized Knowledge Tree, or Bio-PKT. Our core philosophy is that learners are living organisms with biological limits, not just data-processing machines. We treat learning as a closed-loop control system with three main layers. Layer A is the Sensor layer, which estimates the student’s knowledge and fatigue. Layer B is the Control layer, acting as the ethical brain that schedules tasks using a method called Model Predictive Control. Finally, Layer C is the Actuation layer. If stress goes above a safe threshold, this layer triggers a “Restorative Mode,” giving the student relaxing, low-load tasks to recover.
+
+
+Slide 5: Layer A: Multimodal Sensor & Graph Awareness
+Người 1: Let’s look closer at Layer A, which defines the learner’s unified state space. Instead of complex math, think of the learner’s state at any given time—let’s call it state ‘S’—as a combination of three simple things. First is ‘G’, which stands for Topological Knowledge. We use Graph Neural Networks to map out exactly what the student knows and how concepts connect. Second is ‘E’, the Biological Energy. This is a simple score from zero to one hundred that gets depleted as cognitive load increases. Third is ‘Phi’, the Emotional Context. By fusing multimodal data, we can accurately tell the difference between productive engagement and acute stress.
+
+
+Slide 6: Graph-Cognitive Structural Physics - Chaos vs. Structure
+Người 1: Now, let’s look at how our system maps out knowledge. On the left side of this dashboard, you see the traditional “Greedy Agent”. It creates a chaotic, linear path, pushing the student to rush through materials, which results in low retention. On the right, we have our Bio-PKT agent. It uses a structured physics approach, acting like a smart map. It understands that concepts are connected. By ensuring students master the basics before moving to advanced topics, the system builds a solid foundation rather than just rushing for a high score.
+
+
+Slide 7: The Energy-Graph Coupling Mechanism
+Người 1: The core innovation of our framework is connecting this knowledge map to the student’s biological cost. We call this the Energy-Graph Coupling Mechanism. Simply put, trying to learn advanced math without knowing the basics will drain your brain’s battery much faster. Mathematically, we calculate the new energy level as the current energy, minus the cost of focusing, plus the energy recovered during rest. Neurologically, the cost of focusing relates to the brain’s Task Positive Network, while the recovery connects to the Default Mode Network. We are balancing how the brain naturally works.
+
+
+Slide 8: Layer B: The Ethical MPC Controller
+Người 1: This brings us to Layer B, the Ethical Controller. Think of this as the brain of our system. Instead of pushing the student relentlessly, it uses a strategy called Interleaved Load-Modulation. This means it strategically mixes hard, high-focus tasks with active recovery periods. The mathematical goal here is twofold: maximize the learning gain, but strictly enforce a rule that the student’s energy must always stay above a safe baseline. As you can see on the timeline, it sandwiches a “Hard Task” with a “Rest” period to prevent overload before it even begins.
+
+
+Slide 9: Simulation Results: The Digital Safety Grid
+Người 1: To prove this works, we ran one thousand simulated learning sessions. The results were eye-opening. The traditional “Greedy Baseline” approach led to high burnout, with an average of over four critical exhaustion events per student and dangerously low mean energy. In stark contrast, our Bio-PKT system acted as a Digital Safety Grid. It reduced burnout events to near zero and kept the average energy at an optimal level. This proves that we can translate the ethical principle of “Do No Harm” into a guaranteed mathematical framework.
+
+
+Slide 10: Bio-Cybernetic Energy Dynamics
+Người 1: This chart visually captures what is happening to the student’s energy over time. The red line represents the greedy method. You can see it crashing repeatedly to zero, meaning the student is completely exhausted and can no longer learn effectively. Now look at the green line, representing our Bio-PKT system. Notice the healthy “sawtooth” pattern. The energy dips during a hard task but immediately bounces back during a planned rest. It gently oscillates within the green safe zone, ensuring the student maintains cognitive stability throughout the entire learning session.
+
+
+Slide 11: Cumulative Performance Analysis - The “Tortoise and Hare” Effect
+Người 1: When we look at the cumulative performance over time, we see a classic “Tortoise and the Hare” effect. In phase one, the sprint, the greedy baseline agent rushes ahead, gaining a quick early advantage by tackling high-difficulty tasks. But this comes at a steep cost. By phase two, the breakdown, the baseline learner completely runs out of energy, and their learning drops to zero. Meanwhile, in phase three, our Bio-PKT system—acting like the steady tortoise—maintains sustainable growth. By pacing the learner, our system achieved a seven point seven percent increase in total learning gain, allowed students to study almost forty percent longer, and completely eliminated burnout.
+
+
+Slide 12: Comparative Efficacy Analysis
+Người 1: This multi-dimensional evaluation radar chart clearly shows how Bio-PKT outperforms the baseline . Instead of just looking at the final score, we evaluated the whole picture. Our framework not only delivered higher final mastery—an increase of over six percent—but it did so with nearly four times higher energy efficiency . As you can see on the scorecard, burnout events were reduced to zero . Our statistical tests confirmed that these improvements in learning efficiency and emotional stability are highly significant . We proved that you do not have to sacrifice student well-being to achieve excellent academic results.
+
+
+Slide 13: Real-world Implementation: TreeKnowledge
+Người 1: We took these simulated results and built a real-world pilot system called TreeKnowledge. The architecture includes a strict blocking mechanism, which simply means the system mathematically prevents a student from jumping to complex topics until they have securely mastered the prerequisites. But the most exciting part is our Multimodal Affective Sensing. By combining computer vision with wearable biosensors, the system detects if a student is happily engaged or experiencing acute stress . If stress is detected, a Generative AI steps in not as a strict tutor, but as an empathetic companion, triggering a restorative mode to help the student reframe their mindset and relax .
+
+
+Slide 14: Tracking Psych-Dynamics
+Người 1: This live tracking dashboard shows the dramatic difference our system makes in a real week of studying . In the live logs, students pushed by traditional high-stress models reported insomnia and a worsened mood . On the other hand, students guided by Bio-PKT reported sleeping well and having their happiness restored. The bottom graph illustrates the cumulative knowledge gain, showing a smooth, steady upward curve for Bio-PKT, compared to the struggling, chaotic path of the baseline . It is clear visual proof that sustainable pacing leads to better, healthier learning.
+
+
+Slide 15: Conclusion & Future Directions
+Người 1: To conclude, we believe it is time to transition AI in education from a “black box” that strictly optimizes for speed, to a “glass box” that values sustainability and transparency . Our research proves that deeply respecting human biological limits actually improves long-term mastery. Let’s build a future where AI nurtures the learner, rather than just measuring them. Thank you all very much for your time and attention today. I am Thanh-Thang Tran from Dong A University, and I would be happy to answer any questions or connect via the contact details on the screen .
